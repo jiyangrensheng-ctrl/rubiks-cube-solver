@@ -571,7 +571,7 @@ const invertSequence = (moves: number[]): number[] => moves.slice().reverse().ma
 
 // Node budgets per attempt (deterministic; tuned so 10 cubes stay well under the 60 s
 // wall). Attempts: 3 orientations (UD, FB, RL axes) x {cube, inverse}, plain round first.
-export const PLAIN_BUDGET_PER_ATTEMPT = 10_000_000;
+export const PLAIN_BUDGET_PER_ATTEMPT = 3_000_000;
 export const ORDERED_BUDGET_PER_ATTEMPT = 0;
 
 export function solveCube(facelets: string): number[] | null {
